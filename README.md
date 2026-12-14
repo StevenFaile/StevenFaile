@@ -19,11 +19,11 @@ I care most about the parts that make a report last: a clear data model, measure
 ## 🔭 What I'm Currently Working On
 
 - **Public portfolio:** Building interactive Power BI reports on public or fabricated data, each with its data dictionary, screenshots and a short write-up.
-- **[Project B]:** [One line on a second project, or delete this line.]
+<!--- **[Project B]:** [One line on a second project, or delete this line.] -->
 
 ## 🌱 Currently Learning
 
-- [Skill you are actively learning, for example Microsoft Fabric.]
+- CI/CD, Databricks, Fabric
 
 ## 🛠️ Technical Skillset
 
@@ -36,7 +36,7 @@ I care most about the parts that make a report last: a clear data model, measure
 
 #### Data Preparation & Automation
 <p>
-  <img src="https://img.shields.io/badge/Alteryx-[Level]-FFB600?style=flat&logoColor=black" alt="Alteryx Skill Badge">
+  <img src="https://img.shields.io/badge/Alteryx-[Advanced]-FFB600?style=flat&logoColor=black" alt="Alteryx Skill Badge">
 </p>
 
 <!-- Set each [Level] to what you can honestly do: Beginner, Intermediate, Advanced or Expert. -->
