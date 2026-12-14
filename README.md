@@ -36,6 +36,7 @@ I care most about the parts that make a report last: a clear data model, measure
 
 #### Data Preparation & Automation
 <p>
+  <img src="https://img.shields.io/badge/Power%20Query-[Advanced]-1F6FB2?style=flat&logoColor=white" alt="Power Query Skill Badge">
   <img src="https://img.shields.io/badge/Alteryx-[Advanced]-FFB600?style=flat&logoColor=black" alt="Alteryx Skill Badge">
 </p>
 
