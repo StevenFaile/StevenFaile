@@ -14,7 +14,7 @@ I build Power BI reports that people use to make decisions. Most of my work is t
 
 I care most about the parts that make a report last: a clear data model, measures that are named and documented, and report pages a first-time reader can follow without help. I also like automating repeat work so teams can spend their time on harder problems.
 
-### [🏆 Check Out My Full Portfolio Website](https://[your-username].github.io/)
+### [🏆 Check Out My Full Portfolio Website](https://stevenfaile.github.io//)
 
 ## 🔭 What I'm Currently Working On
 
