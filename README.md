@@ -23,7 +23,7 @@ I care most about the parts that make a report last: a clear data model, measure
 
 ## 🌱 Currently Learning
 
-- CI/CD, Databricks, Fabric, Skills, Systems Thinking
+- CI/CD, Databricks, Fabric, Skills, System Thinking, Git/Github
 
 ## 🛠️ Technical Skillset
 
